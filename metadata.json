@@ -1,0 +1,5 @@
+{
+  "name": "Asistente de Tesis de Derecho",
+  "description": "Una aplicación para guiar y generar tesis de licenciatura en Derecho en español, siguiendo una plantilla académica y asegurando la veracidad de las referencias con la API de Gemini.",
+  "requestFramePermissions": []
+}
